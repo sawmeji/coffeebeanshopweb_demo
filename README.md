@@ -1,11 +1,9 @@
+# Premium E-commerce Coffee Website
 
-  # Premium E-commerce Coffee Website
+## Running the code
 
-  This is a code bundle for Premium E-commerce Coffee Website. The original project is available at https://www.figma.com/design/3JJjNzmQMUJnECz0VlayxA/Premium-E-commerce-Coffee-Website.
+Run `npm i` to install the dependencies.
 
-  ## Running the code
+Run `npm run dev` to start the development server.
 
-  Run `npm i` to install the dependencies.
-
-  Run `npm run dev` to start the development server.
-  # coffeebeanshop_demo
+# coffeebeanshop_demo
